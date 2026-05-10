@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan Shahbaz Anwar - Textile Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Faizan Shahbaz Anwar - Textile Engineering student at UAF specializing in Garment Processing, Industrial Hemp Research, and Sustainable Textiles.">
+    <meta name="keywords"
+        content="Faizan Shahbaz Anwar, Textile Engineer, UAF, Garment Processing, Industrial Hemp, Pakistan">
+    <meta name="author" content="Faizan Shahbaz Anwar">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Faizan Shahbaz Anwar - Textile Engineer Portfolio">
+    <meta property="og:description"
+        content="Textile Engineering student at UAF with expertise in Garment Processing and Industrial Hemp Value-Chains.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="dist/output.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <base target="_blank">
+    <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        <div class="spindle"></div>
+        <p class="mt-4 text-slate-400 font-medium tracking-wider text-sm">LOADING PORTFOLIO</p>
+    </div>
+    <div class="nebula">
+        <div class="nebula-p"></div>
+        <div class="nebula-p"></div>
+        <div class="nebula-p"></div>
+    </div>
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-s" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#hero"
+                    class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">FSA</a>
+                <div class="desktop-nav hidden md:flex items-center gap-8">
+                    <a href="#about" class="nav-link text-sm font-medium">About</a>
+                    <a href="#experience" class="nav-link text-sm font-medium">Experience</a>
+                    <a href="#education" class="nav-link text-sm font-medium">Education</a>
+                    <a href="#projects" class="nav-link text-sm font-medium">Projects</a>
+                    <a href="#contact" class="nav-link text-sm font-medium">Contact</a>
+                </div>
+                <div class="burger md:hidden" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="mob-menu" id="mobMenu">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#experience" onclick="toggleMenu()">Experience</a>
+        <a href="#education" onclick="toggleMenu()">Education</a>
+        <a href="#projects" onclick="toggleMenu()">Projects</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <section id="hero" class="min-h-screen flex items-center justify-center relative pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left order-2 md:order-1">
+                    <p class="text-primary font-medium mb-4 tracking-wide text-sm md:text-base">WELCOME TO MY PORTFOLIO
+                    </p>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-4 leading-tight">
+                        Hi, I'm<br><span
+                            class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Faizan
+                            Shahbaz</span><br><span
+                            class="bg-gradient-to-r from-secondary to-primary bg-clip-text text-transparent">Anwar</span>
+                    </h1>
+                    <div class="h-8 md:h-10 mb-8"><span class="typing text-lg md:text-2xl text-slate-300"
+                            id="typingText"></span></div>
+                    <p class="text-slate-400 text-base md:text-lg mb-8 max-w-lg mx-auto md:mx-0">6th Semester Textile
+                        Engineering student at UAF with a passion for Garment Processing, Industrial Hemp Research, and
+                        Sustainable Textile Innovation.</p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start text-slate-400">
+
+                        <a href="#" class="btn-asd btn1" onclick="downloadCV(event)">
+                            <span>
+                                <i class="fa-solid fa-download w-4 h-4 "></i>
+                                Download CV
+                            </span>
+                        </a>
+
+                        <a href="#contact" class="btn-qw btn1">
+                            <span>
+                                <i data-lucide="mail" class="w-4 h-4 mail1"></i>
+                                Get Connected
+                            </span>
+                        </a>
+
+                    </div>
+                </div>
+                <div class="flex justify-center order-1 md:order-2">
+                    <div class="neon w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
+                        <img src="assets/img.png" alt="Faizan Shahbaz Anwar" class="w-full h-full object-cover"
+                            onerror="this.src=''">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce"><i data-lucide="chevron-down"
+                class="w-6 h-6 text-slate-500 www"></i></div>
+    </section>
+    <section id="about" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <div class="neon w-48 h-48 md:w-64 md:h-64 mx-auto md:mx-0 pic1a">
+                        <img src="assets/img.png" alt="Professional Portrait" class="w-full h-full object-cover"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Faizan+Anwar&background=a855f7&color=fff&size=400'">
+                    </div>
+                </div>
+                <div class="reveal">
+                    <p class="text-primary font-medium mb-2 tracking-wide text-sm">ABOUT ME</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Professional Profile</h2>
+                    <p class=" text-slate-400 text-base md:text-lg mb-6 leading-relaxed ">I am a dedicated 6th Semester
+                        Textile Engineering student at the University of Agriculture, Faisalabad (UAF), with a strong
+                        focus on Garment Processing, Dyeing & Finishing, and Industrial Hemp Value-Chains. My academic
+                        journey is complemented by hands-on industry experience through internships at leading textile
+                        corporations.</p>
+                    <p class="text-slate-400 text-base md:text-lg mb-8 leading-relaxed capitalize">I am passionate about
+                        sustainable textile solutions, circular economy approaches, and innovative fiber development
+                        from agro-waste materials. My research interests include specialty yarns, technical textiles,
+                        and eco-friendly processing methods.</p>
+                    <div class="grid grid-cols-3 gap-4 ASD">   
+                        <div class="stat">
+                            <div class="text-2xl md:text-3xl font-bold text-white mb-1">3+</div>
+                            <div class="text-xs md:text-sm text-slate-400">Internships</div>
+                        </div>
+                        <div class="stat">
+                            <div class="text-2xl md:text-3xl font-bold text-white mb-1">3+</div>
+                            <div class="text-xs md:text-sm text-slate-400">Certifications</div>
+                        </div>
+                        <div class="stat">
+                            <div class="text-2xl md:text-3xl font-bold text-white mb-1">A+</div>
+                            <div class="text-xs md:text-sm text-slate-400">Academic Grade</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="sec-div max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+
+    <section id="experience" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-primary font-medium mb-2 tracking-wide text-sm">MY JOURNEY</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Professional Experience</h2>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="timeline reveal">
+                    <div class="timeline-l" id="timelineLine"></div>
+                    <div class="timeline-c" onclick="toggleTimeline(this)">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1 ">
+                                <div class="flex items-center gap-3 mb-2"><span class="badge"><i data-lucide="briefcase"
+                                            class="w-3 h-3"></i> Internship</span><span
+                                        class="text-slate-500 text-sm">2024</span></div>
+                                <h3 class="text-xl font-bold text-white mb-1 qw">Azgard Nine Limited</h3>
+                                <p class="text-primary font-medium qw">Garment Division</p>
+                            </div>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 chev mt-1"></i>
+                        </div>
+                        <div class="timeline-cc">
+                            <div class="pt-4 border-t border-white/10 mt-4">
+                                <p class="text-slate-400 mb-3"><strong class="text-white">Duration:</strong> June 25,
+                                    2024 - August 06, 2024</p>
+                                <ul class="space-y-2 text-slate-400">
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0 "></i><span>Sample execution from
+                                            development to PPS (Pre-Production Sample)</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Fabric selection,
+                                            procurement, and follow-up for sampling</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Daily follow-up of
+                                            samples across all departments to washing and evaluation</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Recognized for honesty,
+                                            commitment, and studious work ethic</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-d" style="top:1.5rem"></div>
+                    </div>
+                    <div class="timeline-c" onclick="toggleTimeline(this)">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1">
+                                <div class="flex items-center gap-3 mb-2"><span class="badge"><i data-lucide="briefcase"
+                                            class="w-3 h-3"></i> Internship</span><span
+                                        class="text-slate-500 text-sm">2025</span></div>
+                                <h3 class="text-xl font-bold text-white mb-1 qw">Arshad Corporation (Pvt) Ltd</h3>
+                                <p class="text-primary font-medium qw">Processing Department</p>
+                            </div>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 chev mt-1"></i>
+                        </div>
+                        <div class="timeline-cc">
+                            <div class="pt-4 border-t border-white/10 mt-4">
+                                <p class="text-slate-400 mb-3"><strong class="text-white">Duration:</strong> June 23,
+                                    2025 - September 04, 2025</p>
+                                <ul class="space-y-2 text-slate-400">
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Fabric follow-up and
+                                            production tracking</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Singeing, De-sizing,
+                                            and Bleaching of fabric processes</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Analysis and correction
+                                            of faults in pre-treatment processes</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Dyeing production using
+                                            PDC (Pad Dry Cure) and PDPC methods</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Chemical and mechanical
+                                            finishing of fabrics</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Physical and chemical
+                                            testing of fabric properties</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-primary mt-1 shrink-0"></i><span>Research and
+                                            Development of chemicals and dyes</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-d" style="top:1.5rem"></div>
+                    </div>
+                    <div class="timeline-c" onclick="toggleTimeline(this)">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1">
+                                <div class="flex items-center gap-3 mb-2"><span
+                                        class="badge bg-green-500/15 text-green-400 border-green-500/20"><i
+                                            data-lucide="briefcase" class="w-3 h-3"></i> Current</span><span
+                                        class="text-slate-500 text-sm">2026</span></div>
+                                <h3 class="text-xl font-bold text-white mb-1 qw">US Group</h3>
+                                <p class="text-primary font-medium qw">Corporate Internship Program</p>
+                            </div>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 chev mt-1"></i>
+                        </div>
+                        <div class="timeline-cc">
+                            <div class="pt-4 border-t border-white/10 mt-4">
+                                <p class="text-slate-400 mb-3"><strong class="text-white">Duration:</strong> April 07,
+                                    2026 - May 18, 2026</p>
+                                <p class="text-slate-400 mb-3"><strong class="text-white">Stipend:</strong> PKR 10,000/-
+                                </p>
+                                <ul class="space-y-2 text-slate-400">
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-green-500 mt-1 shrink-0"></i><span>Paid internship with
+                                            hands-on project assignment</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-green-500 mt-1 shrink-0"></i><span>Training and
+                                            orientation in corporate textile operations</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-green-500 mt-1 shrink-0"></i><span>Focus on learning and
+                                            developing new professional skills</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-green-500 mt-1 shrink-0"></i><span>Practical application
+                                            of university knowledge in industry</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check-circle"
+                                            class="w-4 h-4 text-green-500 mt-1 shrink-0"></i><span>Minimum 80%
+                                            attendance requirement for completion</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-d active" style="top:1.5rem"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="sec-div max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+
+    <section id="education" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-primary font-medium mb-2 tracking-wide text-sm">ACADEMIC BACKGROUND</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Education & Skills</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <div class="edu-c reveal">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center"><i
+                                data-lucide="graduation-cap" class="w-6 h-6 text-primary"></i></div>
+                        <span class="badge">Current</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 qw1">B.Sc. Textile Engineering</h3>
+                    <p class="text-primary font-medium mb-2 qw">University of Agriculture, Faisalabad</p>
+                    <p class="text-slate-400 text-sm mb-4 qw">2022 - 2026 (Expected)</p>
+                    <div class="space-y-2 text-sm text-slate-400">
+                        <p><strong class="text-white qw">Registration:</strong> 2022-ag-4211</p>
+                        <p><strong class="text-white qw">Current Semester:</strong> 6th (Spring 2024-2025)</p>
+                        <p><strong class="text-white qw">CGPA:</strong> 3.28 / 4.00 (82%)</p>
+                    </div>
+                </div>
+                <div class="edu-c reveal">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center"><i
+                                data-lucide="school" class="w-6 h-6 text-secondary"></i></div>
+                        <span class="badge">Completed</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 qw1">Intermediate (Pre-Engineering)</h3>
+                    <p class="text-secondary font-medium mb-2 qw">BISE Faisalabad</p>
+                    <p class="text-slate-400 text-sm mb-4 qw">2020 - 2022</p>
+                    <div class="space-y-2 text-sm text-slate-400">
+                        <p><strong class="text-white qw">Institute:</strong> Govt. Higher Secondary School, Rajana</p>
+                        <p><strong class="text-white qw">Marks:</strong> 770 / 1100 (Grade A)</p>
+                        <p><strong class="text-white qw">Roll No:</strong> 441749</p>
+                    </div>
+                </div>
+                <div class="edu-c reveal">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-green-500/20 flex items-center justify-center"><i
+                                data-lucide="award" class="w-6 h-6 text-green-400"></i></div>
+                        <span class="badge bg-green-500/15 text-green-400 border-green-500/20">A+ Grade</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 qw1">Matriculation (Science)</h3>
+                    <p class="text-green-400 font-medium mb-2 qw">BISE Faisalabad</p>
+                    <p class="text-slate-400 text-sm mb-4 qw">2018 - 2020</p>
+                    <div class="space-y-2 text-sm text-slate-400">
+                        <p><strong class="text-white qw">Institute:</strong> Govt. Higher Secondary School, Rajana</p>
+                        <p><strong class="text-white qw">Marks:</strong> 938 / 1100 (Grade A+)</p>
+                        <p><strong class="text-white qw">Certificate:</strong> P078993</p>
+                    </div>
+                </div>
+                <div class="edu-c reveal">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-orange-500/20 flex items-center justify-center"><i
+                                data-lucide="map-pin" class="w-6 h-6 text-orange-400"></i></div>
+                        <span class="badge bg-orange-500/15 text-orange-400 border-orange-500/20">Verified</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 qw1">Domicile Certificate</h3>
+                    <p class="text-orange-400 font-medium mb-2">Toba Tek Singh, Punjab</p>
+                    <p class="text-slate-400 text-sm mb-4 qw">Issued January 08, 2021</p>
+                    <div class="space-y-2 text-sm text-slate-400">
+                        <p><strong class="text-white qw">Number:</strong> TTS-1-2021-393</p>
+                        <p><strong class="text-white qw">Authority:</strong> Deputy Commissioner, Toba Tek Singh</p>
+                        <p><strong class="text-white qw">Address:</strong> Chak No. 291/GB</p>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal">
+                <h3 class="text-2xl font-bold text-white mb-8 text-center">Technical Skills</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Garment
+                                Processing</span><span class="text-primary">85%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Industrial Hemp
+                                Research</span><span class="text-primary">75%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Dyeing &
+                                Finishing</span><span class="text-primary">80%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Project
+                                Management</span><span class="text-primary">70%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="70"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Quality
+                                Control</span><span class="text-primary">78%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="78"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="text-white font-medium qw1">Research &
+                                Development</span><span class="text-primary">82%</span></div>
+                        <div class="prog-c">
+                            <div class="prog-b" data-width="82"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="sec-div max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+
+    <section id="projects" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-primary font-medium mb-2 tracking-wide text-sm">FEATURED WORK</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-white qw1">Projects & Workshops</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="proj reveal">
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&h=600&fit=crop"
+                        alt="Industrial Hemp Workshop" class="proj-i">
+                    <div class="proj-o">
+                        <span class="badge mb-3"><i data-lucide="calendar" class="w-3 h-3"></i> Jan 15-17, 2025</span>
+                        <h3 class="text-2xl font-bold text-white mb-2 test12">International Stakeholders Workshop</h3>
+                        <p class="text-slate-300 mb-2">Industrial Hemp Value-Chain</p>
+                        <p class="text-slate-400 text-sm mb-4">Implications, Challenges and Prospects</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-400 mb-4"><i data-lucide="map-pin"
+                                class="w-4 h-4"></i>University of Agriculture, Faisalabad</div>
+                        <div class="flex items-center gap-2 text-sm text-slate-400 mb-6"><i data-lucide="user"
+                                class="w-4 h-4"></i>Under Prof. Dr. M. Sarwar Khan (Vice Chancellor)</div>
+                        <button class="btn-p text-sm" onclick="showCert(event)"><span><i data-lucide="eye"
+                                    class="w-4 h-4 btn-view"></i> View Certificate</span></button>
+                    </div>
+                </div>
+                <div class="proj reveal">
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&h=600&fit=crop"
+                        alt="Sustainable Fibers" class="proj-i">
+                    <div class="proj-o ">
+                        <span class="badge mb-3"><i data-lucide="flask-conical" class="w-3 h-3 "></i> Research</span>
+                        <h3 class="text-2xl font-bold text-white mb-2 test12 qw">Sustainable Fibers from Agro-Waste</h3>
+                        <p class="text-slate-300 mb-2">Development for Textile Applications</p>
+                        <p class="text-slate-400 text-sm mb-4 qw">Sep 2024 - May 2025</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-400 mb-4"><i data-lucide="building-2"
+                                class="w-4 h-4 qw"></i>Dept. of Fibre & Textile Technology, UAF</div>
+                        <p class="text-slate-400 text-sm mb-6 qw">Research project focused on converting agricultural waste
+                            materials into usable textile fibers, contributing to circular economy and sustainable
+                            textile production.</p>
+                        <button class="btn-p text-sm" onclick="showProjModal(event)"><span><i data-lucide="info"
+                                    class="w-4 h-4"></i> View Details</span></button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16 reveal">
+                <h3 class="text-2xl font-bold text-white mb-8 text-center qw2">Publications</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div
+                        class="glass rounded-xl p-6 border border-white/5 hover:border-primary/30 transition-all duration-500">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center"><i
+                                    data-lucide="file-text" class="w-5 h-5 text-primary"></i></div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1 qw1">Specialty Yarn in Home Decor</h4>
+                                <p class="text-slate-400 text-sm mb-2 qw">Adding Texture, Charm And Elegance</p>
+                                <span class="text-xs text-slate-500 qw">Published: April 28, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="glass rounded-xl p-6 border border-white/5 hover:border-primary/30 transition-all duration-500">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-secondary/20 flex items-center justify-center"><i
+                                    data-lucide="file-text" class="w-5 h-5 text-secondary"></i></div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1 qw1">Recycling and Circular Economy</h4>
+                                <p class="text-slate-400 text-sm mb-2 qw">Approaches in Technical Textiles</p>
+                                <span class="text-xs text-slate-500 qw">Published: December 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="sec-div max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+
+    <section id="contact" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-primary font-medium mb-2 tracking-wide text-sm">GET IN TOUCH</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-white qw2">Contact Me</h2>
+                <p class="text-slate-400 mt-4 max-w-2xl mx-auto qw">I'm always open to discussing new projects, creative
+                    ideas, or opportunities. Feel free to reach out through any of the channels below.</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-6 mb-12 reveal">
+                    <div class="contact-card">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="mail" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-1">Email</p>
+                        <a href="mailto:faizananwar2003@gmail.com"
+                            class="text-white font-medium hover:text-primary transition-colors text-sm break-all">faizananwar2003@gmail.com</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="phone" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-1">Phone</p>
+                        <a href="tel:+923170440291"
+                            class="text-white font-medium hover:text-primary transition-colors">+92 317 0440291</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-1">Location</p>
+                        <p class="text-white font-medium text-sm">Rajana, Toba Tek Singh, Pakistan</p>
+                    </div>
+                </div>
+
+                <div class="text-center reveal">
+                    <p class="text-slate-400 mb-6">Or connect with me on social media</p>
+                    <div class="flex justify-center gap-4">
+                        <a href="https://wa.me/923170440291" target="_blank" rel="noopener noreferrer" class="soc wa"
+                            aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1QkEFiRNjN/" target="_blank" rel="noopener noreferrer" class="soc fb" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/faizan-shahbaz-anwar-829566298" target="_blank"
+                            rel="noopener noreferrer" class="soc li" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-slate-500 text-sm qw">&copy; 2026 Faizan Shahbaz Anwar. All rights reserved.</p>
+                <div class="flex items-center gap-6 text-sm text-slate-500 qw ass"><span>Built with passion</span><span
+                        class="hidden md:inline">|</span><span>Textile Engineer</span></div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-t" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top"><i data-lucide="arrow-up"
+            class="w-5 h-5"></i></button>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+        onclick="closeCertModal(event)">
+        <div class="relative max-w-4xl w-full bg-dark rounded-2xl overflow-hidden border border-white/10 modal-enter">
+            <button onclick="closeCertModalDirect()"
+                class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors z-10"><i
+                    data-lucide="x" class="w-5 h-5"></i></button>
+            <img src="/assets/certificate.jpeg" alt="Certificate"
+                class="w-full h-auto max-h-[80vh] object-contain"
+                onerror="this.parentElement.innerHTML='<div class=\'p-12 text-center text-slate-400\'>Certificate image not available</div>'">
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="projModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+        onclick="closeProjModalOuter(event)">
+        <div class="relative max-w-2xl w-full bg-dark rounded-2xl overflow-hidden border border-white/10 shadow-2xl modal-enter"
+            onclick="event.stopPropagation()">
+            <!-- Header -->
+            <div class="relative p-6 border-b border-white/10">
+                <div class="flex items-start justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center">
+                            <i data-lucide="flask-conical" class="w-5 h-5 text-green-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white qw">Sustainable Fibers from Agro-Waste</h3>
+                            <p class="text-sm text-slate-400 qw">Development for Textile Applications</p>
+                        </div>
+                    </div>
+                    <button onclick="closeProjModal()"
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Body -->
+            <div class="p-6 space-y-5 max-h-[60vh] overflow-y-auto">
+                <!-- Key Info -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass rounded-xl p-4">
+                        <p class="text-xs text-slate-400 mb-1">Duration</p>
+                        <p class="text-white font-medium text-sm">Sep 2024 - May 2025</p>
+                    </div>
+                    <div class="glass rounded-xl p-4">
+                        <p class="text-xs text-slate-400 mb-1">Department</p>
+                        <p class="text-white font-medium text-sm">Fibre & Textile Technology, UAF</p>
+                    </div>
+                    <div class="glass rounded-xl p-4">
+                        <p class="text-xs text-slate-400 mb-1">Status</p>
+                        <span class="badge bg-green-500/15 text-green-400 border-green-500/20">Completed</span>
+                    </div>
+                    <div class="glass rounded-xl p-4">
+                        <p class="text-xs text-slate-400 mb-1">Focus Area</p>
+                        <p class="text-white font-medium text-sm">Circular Economy</p>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div>
+                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                        <i data-lucide="file-text" class="w-4 h-4 text-primary"></i> Project Overview
+                    </h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        This research project, conducted at the Department of Fibre and Textile Technology, UAF, focuses
+                        on developing sustainable textile fibers from agricultural waste materials. The project
+                        contributes to circular economy approaches and explores innovative methods for eco-friendly
+                        textile production.
+                    </p>
+                </div>
+
+                <!-- Achievements -->
+                <div>
+                    <h4 class="text-white font-semibold mb-3 flex items-center gap-2">
+                        <i data-lucide="trophy" class="w-4 h-4 text-yellow-400"></i> Key Achievements
+                    </h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 glass rounded-xl p-3">
+                            <div class="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="text-white text-sm font-medium">Fiber Extraction from Agro-Waste</p>
+                                <p class="text-slate-400 text-xs mt-0.5">Successfully extracted usable fibers from
+                                    agricultural waste materials</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3 glass rounded-xl p-3">
+                            <div class="w-8 h-8 rounded-lg bg-secondary/20 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-secondary"></i>
+                            </div>
+                            <div>
+                                <p class="text-white text-sm font-medium">Physical & Chemical Characterization</p>
+                                <p class="text-slate-400 text-xs mt-0.5">Comprehensive testing of fiber properties and
+                                    characteristics</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3 glass rounded-xl p-3">
+                            <div class="w-8 h-8 rounded-lg bg-green-500/20 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-green-400"></i>
+                            </div>
+                            <div>
+                                <p class="text-white text-sm font-medium">Textile Application Testing</p>
+                                <p class="text-slate-400 text-xs mt-0.5">Validated usability for various textile
+                                    applications</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3 glass rounded-xl p-3">
+                            <div class="w-8 h-8 rounded-lg bg-yellow-500/20 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <p class="text-white text-sm font-medium">Sustainability Assessment</p>
+                                <p class="text-slate-400 text-xs mt-0.5">Evaluated environmental impact and circular
+                                    economy potential</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Technologies -->
+                <div>
+                    <h4 class="text-white font-semibold mb-2 flex items-center gap-2">
+                        <i data-lucide="cpu" class="w-4 h-4 text-primary"></i> Technologies & Methods
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="badge">Fiber Extraction</span>
+                        <span class="badge">Chemical Testing</span>
+                        <span class="badge">Mechanical Processing</span>
+                        <span class="badge">Sustainability Analysis</span>
+                        <span class="badge">Quality Control</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <!-- <div class="p-4 border-t border-white/10 flex justify-end gap-3">
+                <button onclick="closeProjModal()" class="btn-s text-sm">
+                    <span><i data-lucide="x" class="w-4 h-4"></i> Close</span>
+                </button>
+            </div> -->
+        </div>
+    </div>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>
